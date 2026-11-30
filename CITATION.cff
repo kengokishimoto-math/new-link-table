@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated article and this edition when using the data."
+title: "A New Table of Prime Non-Split Links and Their Geometric Classification — Data and Verification Materials"
+authors:
+  - family-names: Kishimoto
+    given-names: Kengo
+    affiliation: Osaka Institute of Technology
+type: dataset
+version: "PUB29"
+repository-code: https://github.com/kengokishimoto-math/new-link-table
