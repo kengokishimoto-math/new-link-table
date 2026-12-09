@@ -1,28 +1,39 @@
 # New Link Table
 
-Data and verification materials for *A New Table of Prime Non-Split Links and Their Geometric Classification*, by Kengo Kishimoto (Osaka Institute of Technology).
+Data and computational verification materials for *A New Table of Prime Non-Split Links and Their Geometric Classification*, by Kengo Kishimoto (Osaka Institute of Technology).
 
-**Edition PUB29 — private preparation; not yet published.**
+**Data edition PUB384 — Version 1.0.0 release preparation.** The release assets are currently in a draft release; they become downloadable when the release is published.
 
-The table contains 115,702 types of prime non-split links with at least two components and up to 14 crossings: 114,796 hyperbolic, 20 Seifert fibered, and 886 JSJ types. The correspondence table covers 120,574 historical Hoste–Thistlethwaite names.
+The table contains 115,702 types of prime non-split links with at least two components and at most 14 crossings, up to mirror image and disregarding component orientations and order. The geometric counts are 114,796 hyperbolic, 20 Seifert fibered and 886 JSJ. The correspondence table covers 120,574 historical Hoste–Thistlethwaite names.
 
-## Data and verification
+## Three entry points
 
-The intended release asset is `NEW_LINK_TABLE_DATA_PUB29.zip` (104,179,329 bytes). See [SHA256SUMS](SHA256SUMS) for its checksum.
+1. [Electronic Diagram Collection](https://kengokishimoto-math.github.io/new-link-table/) — browse and search link diagrams.
+2. [Link table data (Releases)](https://github.com/kengokishimoto-math/new-link-table/releases) — `NEW_LINK_TABLE_CSV_PUB384.zip` (5,792,265 bytes), containing LinkTable.csv, HT_Correspondence.csv, documentation and a standalone data checker.
+3. [Computational verification materials (Releases)](https://github.com/kengokishimoto-math/new-link-table/releases) — `NEW_LINK_TABLE_VERIFICATION_PUB384.zip` (759,294,749 bytes), containing the tables, geometric evidence and 17 adopted conditional upper-bound routes.
 
-After downloading the asset from Releases, extract it once into a new empty directory. Read the README.md and supplement.pdf **inside the archive** for the data layout and complete verification instructions. The compact PD/DT lookup table and HT correspondence table are in `C23/P13/data/` within the archive.
+Use [SHA256SUMS](SHA256SUMS) or the release asset `SHA256SUMS_PUB384.txt` to check the downloads.
 
-Python 3.11 or later and a C++17 compiler are required for the documented mathematical checks. For example, from the extracted package root:
+## Start here
+
+Extract the selected archive once into a new empty directory. For the CSV archive, follow its README and run:
 
 ```sh
-python3 -B VERIFY_CANDIDATE.py --stage inventory --out ../check_inventory
-python3 -B VERIFY_CANDIDATE.py --stage records --out ../check_records
+python3 -B -S VERIFY_DATA.py
 ```
 
-Do not use Python -O or -OO. Original HT DT data are external inputs and are not distributed in the archive. Saved-report bindings, explicit certificates and fresh computations have different scopes. The checks do not rerun the complete shadow census or all native geometry computations; the historical census qualifications and fixed lower-table completeness assumptions remain in force.
+For the computational verification archive, use Linux and Python 3.11 or later, and a C++17 compiler and a C compiler where required. Run from the extracted archive root:
+
+```sh
+python3 -B -S VERIFY.py check
+```
+
+The expected final line is `PASS_DATA_GEOMETRY_CLOSURE_AND_17_DOMAIN_INCLUDED_INPUTS`. This is an integrated input and consistency check, not a fresh replay of every mathematical proof. See the archive's README.md, REPLAY_GUIDE.md, COVERAGE_ROUTES.csv and module documentation for the scope and commands of individual mathematical replays. Do not use Python -O or -OO. Use fresh output directories outside the archive. Install external dependencies separately.
+
+Earlier mathematical replays, saved evidence and fresh computations are distinguished in the archive. The historical census qualifications and fixed lower-table assumptions remain in force. Not every selected-package interface has been fully replayed in this edition. The JSJ evidence establishes the geometric type, not a complete JSJ decomposition.
 
 ## Citation and reuse
 
-See [CITATION.cff](CITATION.cff), [LICENSE-SCOPE.md](LICENSE-SCOPE.md), and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Original eligible data and code are covered by CC BY 4.0 and MIT respectively, within rights held; third-party materials are not relicensed. The full license texts are included in the data archive.
+See [CITATION.cff](CITATION.cff), [LICENSE-SCOPE.md](LICENSE-SCOPE.md), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [LICENSE-CODE.txt](LICENSE-CODE.txt) and [LICENSE-DATA.txt](LICENSE-DATA.txt). Original eligible data and code are covered by CC BY 4.0 and MIT respectively, within rights held. Third-party materials retain their original terms. The original HT DT source CSV is not included.
 
 No public release, DOI or arXiv identifier has yet been assigned.
