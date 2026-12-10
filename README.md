@@ -2,17 +2,17 @@
 
 Data and computational verification materials for *A New Table of Prime Non-Split Links and Their Geometric Classification*, by Kengo Kishimoto (Osaka Institute of Technology).
 
-**Data edition PUB384; hyperbolic verification update PUB386 — Version 1.0.0 release preparation.** The release assets are currently in a draft release; they become downloadable when the release is published.
+**Data edition PUB387; verification edition PUB386 — Version 1.0.0 release preparation.** The release assets are currently in a draft release; they become downloadable when the release is published.
 
 The table contains 115,702 types of prime non-split links with at least two components and at most 14 crossings, up to mirror image and disregarding component orientations and order. The geometric counts are 114,796 hyperbolic, 20 Seifert fibered and 886 JSJ. The correspondence table covers 120,574 historical Hoste–Thistlethwaite names.
 
 ## Three entry points
 
 1. [Electronic Diagram Collection](https://kengokishimoto-math.github.io/new-link-table/) — browse and search link diagrams.
-2. [Link table data (Releases)](https://github.com/kengokishimoto-math/new-link-table/releases) — `NEW_LINK_TABLE_CSV_PUB384.zip` (5,792,265 bytes), containing LinkTable.csv, HT_Correspondence.csv, documentation and a standalone data checker.
+2. [Link table data (Releases)](https://github.com/kengokishimoto-math/new-link-table/releases) — `NEW_LINK_TABLE_CSV_PUB387.zip` (5,704,214 bytes), containing LinkTable.csv, HT_Correspondence.csv, documentation and a standalone data checker.
 3. [Computational verification materials (Releases)](https://github.com/kengokishimoto-math/new-link-table/releases) — `NEW_LINK_TABLE_VERIFICATION_PUB386.zip` (511,577,668 bytes), containing the tables, geometric evidence and 17 adopted conditional upper-bound routes.
 
-Use [SHA256SUMS](SHA256SUMS) or the release asset `SHA256SUMS_PUB386.txt` to check the downloads.
+Use [SHA256SUMS](SHA256SUMS) or the release asset `SHA256SUMS_PUB387.txt` to check the downloads.
 
 ## Start here
 
