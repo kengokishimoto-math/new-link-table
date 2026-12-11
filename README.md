@@ -4,6 +4,8 @@ Data and computational verification materials for *A New Table of Prime Non-Spli
 
 **Version 1.0.0.**
 
+**Article:** [arXiv:2612.16549](https://arxiv.org/abs/2612.16549) (2026). This release accompanies [version 1](https://arxiv.org/abs/2612.16549v1) of the article.
+
 The table contains 115,702 types of prime non-split links with at least two components and at most 14 crossings, up to mirror image and disregarding component orientations and order. The geometric counts are 114,796 hyperbolic, 20 Seifert fibered and 886 JSJ. The correspondence table covers 120,574 historical Hoste–Thistlethwaite names.
 
 ## Three entry points
