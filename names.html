@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Link names | New Link Table</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.55 Arial, sans-serif;margin:0;background:#f5f7fa;color:#203044}main{max-width:1090px;margin:3rem auto;padding:0 4%}h1{margin:0;font: bold 2.2rem Georgia,serif}p,small{color:#51657b}input,button{border:1px solid #a6b8c6;padding:10px;border-radius:5px;font:inherit;background:white}input{min-width:0;width:min(100%,420px);font-family:Arial,sans-serif}button{cursor:pointer;font-size:14px}section{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1px;background:#d6e0e8;border:1px solid #d6e0e8;margin-top:15px}a{color:#126480;text-underline-offset:4px}section a{font:600 16px Georgia,serif;padding:14px;background:white;text-decoration:none}a:hover{text-decoration:underline}small{font:13px Arial,sans-serif;display:block;margin-top:7px;overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#info{flex:1;font-size:14px;min-width:115px}
+</style>
+<main><a href="index.html">‹ Diagram collection</a><h1 style="margin-top:14px">New Link Table</h1><p>Link invariants · 115,702 types · Up to 14 crossings</p>
+<nav><input id="name" type="search" aria-label="Find a link" placeholder="Link name or HT name"><span id="info">Loading…</span><button id="prev">Previous</button><button id="next">Next</button></nav><section id="list"></section></main>
+<script>
+const $=id=>document.getElementById(id);let rows=[],hits=[],pos=0;
+function show(){
+ $('list').replaceChildren();for(const [n,ht] of hits.slice(pos,pos+60)){
+ let a=document.createElement('a');a.href='invariants.html?name='+encodeURIComponent(n);a.textContent=n;
+ let s=document.createElement('small');s.textContent=ht.split(',').join(' · ')||'No HT entry';a.append(s);$('list').append(a)}
+ $('info').textContent=hits.length?(pos+1)+'–'+Math.min(pos+60,hits.length)+' of '+hits.length.toLocaleString('en'):'No matches';
+ $('prev').disabled=!pos;$('next').disabled=pos+60>=hits.length
+}
+function find(){pos=0;let q=$('name').value.trim().toLowerCase();hits=q?rows.filter(([n,h])=>n.toLowerCase().startsWith(q)||h.toLowerCase().includes(q)):rows;show()}
+async function accept(b){rows=await new Response(new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+$('name').value=new URLSearchParams(location.search).get('name')||'';$('name').oninput=find;$('prev').onclick=()=>{pos-=60;show()};$('next').onclick=()=>{pos+=60;show()};find()}
+</script><script src="invariants/names.js"></script></html>

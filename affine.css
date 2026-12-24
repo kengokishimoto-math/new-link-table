@@ -1,0 +1,24 @@
+.affine{border-spacing:0;border-collapse:collapse;width:100%;font:14px/1.4 Arial, sans-serif;color:#193b50;text-align:left;font-variant-numeric:tabular-nums}
+.affine td,.affine th{white-space:nowrap;padding:8px 18px;vertical-align:middle;border:0;border-bottom:1px solid #e2eaee}
+.affine th{background:#edf3f6;color:#496578;font-size:12px;font-weight:600}
+.affine tr:last-child td{border-bottom:0}
+.affine td:nth-child(2){font:18px/1.1 Georgia,'Liberation Serif',serif}
+.affine sub,.deflist sub{font-size:.68em;line-height:0}
+.affine th:last-child,.affine td:last-child{text-align:right}
+.affine td.number{color:#075c63;font:600 15px/1.4 Arial, sans-serif;font-variant-numeric:tabular-nums}
+.affine tbody tr:hover{background:#f4fafa}
+.affine tbody tr:nth-child(3),.affine tbody tr:nth-child(5){border-top:1px solid #c4d6de}
+.affine-error{color:#8c4329;padding:12px 16px;font-size:14px}
+aside .affine{background:transparent;font-size:13px}
+aside .affine th,aside .affine td{padding:5px 8px}
+aside .affine td.number{font-size:14px}
+aside .affine td:nth-child(2){font-size:17px}
+@media(max-width:520px){
+ .affine td,.affine th{padding:9px 7px;font-size:12px}
+ .affine td.number{font-size:13px}
+ .affine td:nth-child(2){font-size:16px}
+}
+@media(max-width:375px){
+ .affine td,.affine th,aside .affine td,aside .affine th{padding:7px 4px;font-size:11px}
+ .affine td.number,aside .affine td.number{font-size:12px}
+}

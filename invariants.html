@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Invariants | New Link Table</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f9;color:#1b3446;font:15px/1.55 Arial, sans-serif;font-variant-numeric:tabular-nums}header{background:#12374a;color:white}header nav,main{max-width:1100px;padding:18px clamp(14px,4vw,40px);margin:auto}header nav,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}header a{color:white;text-decoration:none;font:600 21px Georgia}header a:hover{text-decoration:underline}nav span{color:#c7e4eb;letter-spacing:.12em;text-transform:uppercase;font-size:11px}a,summary{color:#116883;cursor:pointer;text-underline-offset:3px}button{cursor:pointer;background:white;border:1px solid #bcced8;color:#155975;font:500 13px Arial,sans-serif;border-radius:5px;padding:6px 10px}a:hover,button:hover{color:#16826c}h1,h2,h3,p{margin:0}h1{font:600 clamp(28px,5vw,41px) Georgia;color:#143e50}h2{scroll-margin-top:16px;font:600 23px Georgia;margin:30px 0 10px}h3{font-size:14px;color:#254f61}p,small,footer{color:#50657a;font-size:13px}p{margin:5px 0 12px}section{background:white;border:1px solid #d4dfe5;border-radius:8px;overflow:hidden}.box{padding:20px}.hero{display:flex;align-items:center;gap:18px;margin-top:14px;flex-wrap:wrap}.hero>div:first-child{flex:1;min-width:220px}.metrics{display:flex;gap:15px 30px;flex-wrap:wrap;margin-top:16px}.metrics small{display:block}.metrics b{font:600 22px Georgia}#plot svg{display:block;width:162px;height:147px}.nav{display:flex;flex-wrap:wrap;gap:10px 20px;border-bottom:1px solid #cbd9e0;margin-top:16px;padding-bottom:12px;white-space:nowrap;font-size:14px}.tab{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{padding:11px 16px;border-bottom:1px solid #e2eaf0;vertical-align:top}th{background:#eaf1f5;color:#3f5e70;font-size:12px;white-space:nowrap}tr:last-child td{border-bottom:0}td:first-child{white-space:nowrap}code,.number{font:15px/1.55 ui-monospace,monospace;color:#0c595a}.number{white-space:nowrap;font-weight:600}.expr{font:18px/1.85 Georgia,serif;padding:9px 0 3px;overflow-wrap:anywhere}.expr span{display:inline-block;margin-right:.25em}.expr sup{font-size:69%;line-height:0}.equation{padding:15px 20px;border-bottom:1px solid #e3e9ed}.equation:last-child{border-bottom:0}.codes{overflow-wrap:anywhere;margin-top:8px}summary{font-size:13px}.flag{color:#126559;background:#e4f3ef;padding:3px 9px;border-radius:4px;display:inline-block;font-size:13px;font-weight:500}footer{padding:24px 0}#status{padding:35px 0}.mat{display:inline-grid;border-left:2px solid #567883;border-right:2px solid #567883;text-align:right;gap:2px 12px;padding:3px 9px;font:16px Georgia}.flex{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.muted{font-size:13px;color:#567}#title{overflow-wrap:anywhere}details>summary{padding:3px 0}
+@media(max-width:580px){th,td{padding:9px 10px}.box,.equation{padding:14px}.hero{gap:10px}.hero>div:first-child{min-width:100%}.metrics{gap:10px 20px}.metrics b{font-size:19px}.expr{font-size:17px}.nav{display:grid;grid-template-columns:auto auto auto;justify-content:start;gap:8px 12px;font-size:13px;white-space:normal}#plot{margin:auto}button{font-size:12px}.number{font-size:14px}header nav{padding:14px}h2{font-size:21px}}
+@media print{button,.nav,header{display:none}body{background:white}section,.tab{overflow:visible}tr,.equation{break-inside:avoid}}
+h1,h2,.metrics b,.expr,.mat,header a{font-family:Georgia,'Liberation Serif',serif}
+header a:hover{color:white}.nav a{text-decoration:none;font-weight:500}.nav a:hover{text-decoration:underline}
+#plot img{display:block}.metrics b{font-variant-numeric:lining-nums tabular-nums}
+#article{min-width:0}.box{min-width:0}.codes code{overflow-wrap:anywhere}
+.equation{padding:13px 20px}.expr{padding-top:5px;line-height:1.75}
+#poly+details{padding:9px 0}details summary{font-size:14px;font-weight:500;list-style:none}details summary::-webkit-details-marker{display:none}details summary:before{content:"+";display:inline-block;width:18px}details[open] summary:before{content:"−"}
+#whole{margin:0}.wholerow{margin:22px 0 10px;scroll-margin-top:16px}
+#affine-data{overflow:hidden}.bar{border-bottom:1px solid #d7e3e7;padding:10px 18px}
+.bar strong{color:#0d676b;font-size:12px;letter-spacing:.065em}
+.bar small{margin-left:10px}.bar button{font-size:12px}
+.defs{padding:16px 18px 18px;border-top:1px solid #d7e3e7;background:#fbfdfe}
+.defs h3{margin-bottom:6px}.defs p,.deflist{font-size:14px;line-height:1.55}
+.defs p{color:#365263;margin:6px 0 10px}
+.deflist{display:grid;grid-template-columns:64px 1fr;row-gap:6px;margin:0}
+.deflist dt{font:17px Georgia,'Liberation Serif',serif;color:#0e5667}
+.deflist dd{margin:0;color:#284458}.defs p:last-child{margin:9px 0 0;font-size:13px;color:#50657a}
+#whole:target,#diagram:target,#polynomials:target{color:#076975}
+@media(max-width:580px){.bar,.defs,.equation{padding:12px}.bar small{display:none}.deflist{grid-template-columns:50px 1fr}.defs p,.deflist{font-size:13px}.nav{display:flex;gap:6px 12px}.mat{gap:2px 8px;font-size:15px}.metrics b{font-size:19px}.expr{font-size:16px}.hero{justify-content:center}.hero>div:first-child{max-width:100%}}
+@media(max-width:370px){.nav{font-size:12px;gap:6px 8px}.bar{padding:8px}.mat{gap:2px 6px}header nav{gap:6px}}
+</style><link rel="stylesheet" href="affine.css">
+<header><nav><a href="index.html">New Link Table</a><span>Link invariants</span></nav></header>
+<main><div class="row"><div class="flex"><a href="names.html">All link names</a><a hidden id="back">Diagram collection</a></div><button id="copyurl">Copy page URL</button></div>
+<div id="status" role="status">Loading the record…</div><article hidden id="article">
+<section class="hero box"><div><div class="row"><h1 id="title"></h1><span id="classification" class="flag"></span></div><p id="ht"></p><div class="metrics" id="metrics"></div></div><div id="plot"></div></section>
+<nav class="nav" aria-label="Record sections"><a href="#diagram">Diagram data</a><a href="#polynomials">Polynomials</a><a href="#whole">Homomorphisms</a></nav>
+<h2 id="diagram">Representative diagram data</h2><section class="box"><div class="flex"><div><h3>Linking matrix</h3><small>Components ordered by least edge label</small></div><div id="matrix"></div></div><div id="codes"></div></section>
+<h2 id="polynomials">Polynomial invariants</h2>
+<p>For the selected oriented representative. The unknot has value 1 in each normalization. Use Copy to obtain the exact Laurent polynomial.</p>
+<section id="poly"></section>
+<details class="box"><summary>Variables and normalization</summary><p>Conway ∇(z) = P(1,z). Jones V(q²) = P(q²,q − q⁻¹). The HOMFLY–PT convention is v⁻¹P₊ − vP₋ = zP₀. Kauffman F(a,z) = a⁻ʷΛ uses the original sum convention, with Q(x) = F(1,x).</p></details>
+<div class="row wholerow"><h2 id="whole">Homomorphisms to affine groups</h2></div>
+<section id="affine-data" aria-labelledby="whole">
+<div class="row bar"><div><strong>TF01</strong><small>Whole-link invariants</small></div><button id="copyvalues" disabled>Copy values</button></div>
+<div id="counts" aria-live="polite"></div>
+<div class="defs">
+<h3>Definitions</h3>
+<p>We count homomorphisms from the link group, including non-surjective maps. Conjugate maps count separately. Choose one meridian per component. Its image acts on <i>x</i> by the affine map <i>g</i><sub>i</sub>(<i>x</i>) = <i>U</i><sub>i</sub><i>x</i> + <i>v</i><sub>i</sub>.</p>
+<dl class="deflist">
+<dt><i>H</i><sub>32</sub></dt><dd>All homomorphisms to AGL(3,2).</dd>
+<dt><i>M</i><sub>32</sub>(2)</dt><dd>For each homomorphism to AGL(3,2), count the components for which the linear part <i>U</i><sub>i</sub> has order 2. Sum over all homomorphisms.</dd>
+<dt><i>T</i><sub>25</sub></dt><dd>Homomorphisms to AGL(2,5) for which exactly two components have nontranslation meridian images. Translations have <i>U</i><sub>i</sub> = <i>I</i> and include the identity.</dd>
+<dt><i>F</i><sub>25</sub></dt><dd>Among those counted by <i>T</i><sub>25</sub>, the homomorphisms for which each of these two images has exactly one fixed point.</dd>
+<dt><i>S</i></dt><dd>Homomorphisms to AGL(3,3) for which every meridian image has exactly one fixed point. One image has order 4 and all the others have order 2.</dd>
+</dl>
+<p>For <i>F</i><sub>25</sub> and <i>S</i>, the fixed points may differ from one component to another.</p>
+</div></section>
+<footer>New Link Table · Kengo Kishimoto · <a href="https://github.com/kengokishimoto-math/new-link-table">Project and citation</a><br>Mirrors, component orientations and component order are identified in the table. The PD and incoming slots specify one choice. A gallery drawing need not show these orientations. Hyperbolic volume is a numerical approximation for the exterior, rounded to eight decimal places. No volume is assigned to Seifert fibered or JSJ types.</footer>
+</article></main>
+<script src="affine.js"></script><script>
+'use strict';
+const $=id=>document.getElementById(id), nameKey=new URLSearchParams(location.search).get('name')||'2L5ah_1';
+const e=(tag,text,cls)=>{const t=document.createElement(tag);if(text!=null)t.textContent=text;if(cls)t.className=cls;return t};
+
+function copy(b,value){b.onclick=async()=>{try{await navigator.clipboard.writeText(value);const old=b.textContent;b.textContent='Copied';setTimeout(()=>b.textContent=old,1400)}catch{prompt('Copy this value',value)}}}
+function readBlock(folder,key){
+ return new Promise((resolve,reject)=>{
+  const script=e('script');let ok=false;
+  window.accept=async b=>{ok=true;try{const bytes=Uint8Array.from(atob(b),x=>x.charCodeAt(0));
+    const values=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+    if(!Object.hasOwn(values,nameKey))throw Error('Unknown link name.');resolve(values[nameKey])}catch(err){reject(err)}};
+  script.src='invariants/'+folder+'/'+key+'.js';script.onerror=()=>reject(Error('Link or data file not found.'));script.onload=()=>{if(!ok)reject(Error('Invalid record.'))};document.head.append(script)
+ })
+}
+function formula(s){
+ const d=e('div',null,'expr'),terms=s.replace(/[()]/g,'').replace(/\^-/g,'^~').match(/[+-]?[^+-]+/g)||[];
+ for(const term of terms){const x=e('span');for(const part of term.matchAll(/([aqxvz])(?:\^(~?\d+))?|([0-9]+|[+-])/g)){
+ if(part[1]){x.append(e('i',part[1]));if(part[2])x.append(e('sup',part[2].replace('~','−')))}
+ else x.append(part[3]==='-'?'− ':part[3]==='+'?'+ ':part[3])
+ }d.append(x)}return d
+}
+function item(label,s,math){const box=e('div',null,math?'equation':'codes'),bar=e('div',null,'row'),b=e('button','Copy');copy(b,s);bar.append(e('h3',label),b);box.append(bar,math?formula(s):e('code',s));return box}
+function render(t,data){
+ const [x,k,a,g,det,vol,lm,cw,jo,ho,q,ka,w,pd,incoming,dt,ht,chunk,variant]=t;
+
+ document.title=nameKey+' | New Link Table';$('title').textContent=nameKey;
+ $('classification').textContent=(a==='a'?'Alternating':'Non-alternating')+' · '+({h:'Hyperbolic',s:'Seifert fibered',j:'JSJ'})[g];
+ $('ht').textContent=ht.length?'HT names · '+ht.join(', '):'No HT entry';
+ for(const [label,val] of [['Crossings',x],['Components',k],['Determinant',det],['Volume',vol||'N/A'],['Writhe',w]]){const z=e('div');z.append(e('small',label),e('b',val));$('metrics').append(z)}
+ try{
+  const values=TF01.decode(data);
+  $('counts').append(TF01.createTable(values));
+  copy($('copyvalues'),TF01.tsv(nameKey,values));$('copyvalues').disabled=false;
+ }catch{$('counts').append(e('div','TF01 data unavailable.','affine-error'))}
+ for(const [label,s] of [['Conway · ∇(z)',cw],['Jones · V(q²)',jo],['HOMFLY–PT · P(v,z)',ho],['Q · Q(x)',q],['Kauffman · F(a,z)',ka]])$('poly').append(item(label,s,true));
+ let matrix=e('div',null,'mat');matrix.style.gridTemplateColumns='repeat('+k+',auto)';for(const b of JSON.parse(lm).flat())matrix.append(e('span',b));$('matrix').append(matrix);
+ for(const [label,s] of [['PD code',pd],['Incoming slots (0–3)',incoming],['DT code',dt]])$('codes').append(item(label,s,false));
+ draw(chunk,variant).catch(()=>$('plot').append(e('small','Diagram unavailable. Reload to retry.')))
+ $('article').hidden=false;$('status').hidden=true;
+}
+async function draw(chunk,id){
+ const r=await fetch(chunk);
+ if(!r.ok)throw Error('Diagram unavailable.');
+ const data=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();
+ let pref;try{pref=sessionStorage.getItem('nlt-v-'+nameKey)}catch{}
+ const arr=data[nameKey],v=arr.find(x=>x.id===pref)||arr.find(x=>x.id===id);if(!v)return;
+ const url='index.html?name='+encodeURIComponent(nameKey),anchor=e('a');
+ $('back').href=url;$('back').hidden=false;anchor.href=url+'&variant='+encodeURIComponent(v.id);anchor.title='Open this link in the diagram collection';
+ const pic=e('img');pic.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(v.svg);pic.width=160;pic.height=150;pic.alt='Diagram of '+nameKey;pic.style.objectFit='contain';anchor.append(pic);$('plot').append(anchor)
+}
+async function run(){
+ copy($('copyurl'),location.href);
+ const match=nameKey.match(/^([2-7]L(?:[2-9]|1[0-4])[an][hsj])_([1-9][0-9]{0,5})$/);
+ if(!match)throw Error('Invalid link name.');
+ const key=match[1]+'_'+Math.floor((Number(match[2])-1)/256);
+ const t=await readBlock('table',key),v=await readBlock('tf01',key).catch(()=>null);
+ render(t,v);
+ if(['#whole','#polynomials','#diagram'].includes(location.hash))requestAnimationFrame(()=>$(location.hash.slice(1)).scrollIntoView())
+}
+run().catch(err=>{$('status').textContent=err.message+' Choose a name from the index above.'})
+</script></html>
