@@ -1,3 +1,5 @@
+> For version 2.0.0, see [Sources](docs/v2/Sources.md) and `v2/NOTICES.md` in the release. The PUB384 inventory below concerns the earlier materials only.
+
 # Third-party notices — PUB384
 
 See the associated article References and preserved source and provenance records. The author has selected retention of representative codes with attribution. Citation is not a grant of redistribution rights; third-party terms remain in force. The original HT DT source CSV is external. Historical notices retain their original scope and dates.

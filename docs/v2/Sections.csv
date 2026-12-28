@@ -1,0 +1,31 @@
+key,title,page
+1,Getting Started,1
+1.1,Choosing a Starting Point,1
+1.2,Preparing the Environment,2
+1.3,Checking the Two Tables,3
+1.4,Reading an Execution Log,4
+2,Replaying Worked Examples,5
+2.1,A Small Run with the Reference Code,5
+2.2,Replaying the Join in Case B,6
+2.3,Distinguishing Two Rows in Case A,7
+2.4,Following the Mixed Pair in Case C,8
+3,Enumeration and Coverage,9
+3.1,Generating Shadows and Assignments,9
+3.2,From Eight Nodes to Twenty-One Cells,10
+3.3,Selecting a Domain and a Stage,11
+3.4,Reading the Coverage Ledger,15
+4,Geometric Checks,16
+4.1,Signatures and Local Certificates,16
+4.2,Recomputing Hyperbolic Signatures,17
+4.3,Checking Maps and Markings,19
+4.4,Nonhyperbolic Certificates,20
+5,Distinctness and the Counts in the Paper,22
+5.1,Rebuilding the Eight Comparisons,22
+5.2,Checking the Remaining Pairs,24
+5.3,Table 1 and Crossing Numbers,25
+5.4,Tables 3 and 4,26
+6,Reproducing the HT Correspondence,27
+6.1,Checking the Offline Ledger,27
+6.2,Starting from External DT Codes,29
+6.3,The Illustrated Pairs and Unlisted Types,31
+6.4,Table 2 and the Final Report,33

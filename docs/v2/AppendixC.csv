@@ -1,0 +1,9 @@
+domain,historical,edges,exits,v2_initial,key
+12C2,sample only documented for independent local check,472945,604501,sample of 256 edges and 256 exits,3 12C2 local
+12C3,saved full audit,127153,160480,see domain replay and stage definition,3 12C3 replay
+13C2,saved full audit,4470353,5462961,see domain replay and stage definition,3 13C2 replay
+13C3,saved full audit,1123822,1400081,sample of 256 edges and 256 exits,3 13C3 local
+14C2,saved full audit,39860217,47866712,see domain replay and stage definition,3 14C2 replay
+14C3,saved full audit / compressed exits,11926252,5754528,see domain replay and stage definition,3 14C3 replay
+14C3,saved full audit / regenerated exits,11926252,14082058,see domain replay and stage definition,3 14C3 replay
+14C4,saved full audit,1144565,1445825,see domain replay and stage definition,3 14C4 replay

@@ -1,0 +1,12 @@
+id,topic,section,scope
+IV-01,Coverage records,"Ch. 2, App. A",Match the original ledger to the adopted witnesses and subsequent checks for each of the 17 domains.
+IV-02,Hyperbolic links,Ch. 3,"Follow each full signature to its route. The index distinguishes receipts, local certificates and earlier computations."
+IV-03,The 906 nonhyperbolic rows,"Ch. 4, 5.3","Use the same PD to connect the separate checks of eligibility, geometric type and distinctness."
+IV-04,HT correspondence,Ch. 6,Fix the external input before tracing the ledger entries and their witnesses. Section 6.1 lists the identifying digests.
+IV-05,The 13C3 log,"2.4, App. C",Keep the original release separate from the regenerated file. Record which input was used for each successful run.
+IV-06,From screening to the remaining pairs,5.1--5.3,Follow the R5 blocks into the R6 comparisons. The keys identify both members of every pair.
+IV-07,Supplementary audits,"Ch. 2, App. C",Separate the saved audits and the sampled initial replays in 12C2 and 13C3.
+IV-08,Index of evidence,"1.2, Evidence.csv",Extend the 24 entries with section references and the records for individual domains.
+IV-09,The four tables of the paper,"4.2, 4.5, 5.4, 6.5","Use the counts in Part II, Chapter 12. Present each table with the evidence for its entries."
+IV-10,Shared data for comparisons,5.1--5.3,Use the same R31 files to identify the rows at the last screening stage and the endpoints in the remaining pairs.
+IV-11,Quadrangulations,2.1,Compare the rooted formula in Orbits.py and the regenerated streams in the all shadows check.

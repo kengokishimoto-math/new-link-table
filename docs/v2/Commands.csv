@@ -1,0 +1,60 @@
+key,command,expected,lines,sha256,scope
+1 tables,sh D1/reader/check.sh tables,D1/reader/tables.stdout,2,485684b3220e68d286fdac25043eec27557be325f76844ebf80fb03a18867a43,local
+1 lookup,sh D1/reader/check.sh lookup,D1/reader/lookup.stdout,3,2bb54a5e7ed1737b6b9b3fdf414d3320937e95a18eb0b247be8e3376b8cb8f35,local
+1 check,sh D1/reader/check.sh check,D1/reader/check.stdout,8,5aad8b3693d50a72d54d9a232160a68913b1abaa2a749e6dd807d90c984174d6,local
+2 9c2,sh D2/reader/run.sh 9c2,D2/reader/expected/9c2.out,3,a597fe113cdb13dda4ab34ccee6c5b22b9798c780ac87f7f082ac4c52b391b59,local
+2 A,sh D2/reader/run.sh A,D2/reader/expected/A.out,5,750a174d7d1533a21b893458be8a9f6fb02885b54100713447e7982a0ce0df81,local
+2 B,sh D2/reader/run.sh B,D2/reader/expected/B.out,4,8f7348a6a8fcecffd0357d89db265207f115936cbf23c88f374827822481baf3,local
+2 C,sh D2/reader/run.sh C,D2/reader/expected/C.out,6,278035516382a249a0efcc0c2c4860f46a9db1e54d411b666d8499c111a6b32e,local
+4 hyper,sh D4/reader/run.sh hyper,D4/reader/expected/hyper.out,23,6a2d40254a8992ca1451fb5c2f654cc8cacd4e63243f83c3b1729c080ed7592c,local
+4 select,sh D4/reader/run.sh select,D4/reader/expected/select.out,11,401273346b322ad3b2640f01dde9f3122374505218dec766f2f66353b9651c76,local
+4 prime,sh D4/reader/run.sh prime,D4/reader/expected/prime.out,18,c381cf6464215b5dc532d4ac2b673601a2e8b1e9d5906d9120d0b995aec5b947,local
+4 types,sh D4/reader/run.sh types,D4/reader/expected/types.out,43,a8782550db166e703cc14877004dd961da252dc8434c8cc2bea42c8d960cfee3,local
+5 standard,sh D5/reader/run.sh standard,D5/reader/expected/standard.out,20,6f9a0660bfd0f4549a3ec5fb8d47ba140bf3b8461a9cee306e584829b65c770f,local
+5 rebuild,sh D5/reader/run.sh rebuild,D5/reader/expected/rebuild.out,12,5dcd50847bf1c2969bc8ae2cc5aa2f4301799fee27d14f62cd7533090db78611,local
+5 pairs,sh D5/reader/run.sh pairs,D5/reader/expected/pairs.out,6,24459d879c6c14186cf0e35f3e3b7c63a1e09e457beab98e61682574be178e5a,local
+5 table1,sh D5/reader/run.sh table1,D5/reader/expected/table1.out,84,84975812b4c2dd13a6eb458162d32723e52e63a5533605cffaf9fc03cd5e47c8,local
+5 models,sh D5/reader/run.sh models,D5/reader/expected/models.out,41,2c7f238ed048175d39e99b95a60ca5f9d49e1c41f0354db16c09991bc3586c12,local
+6 files,sh D6/reader/run.sh files,D6/reader/expected/files.out,1,4501600eca7f39dfc01721ceb4696901e8f5101927d4b8ffd2ef5270090328ad,local
+6 ledger,sh D6/reader/run.sh ledger,D6/reader/expected/ledger.out,58,d698fa1684bcc462ad3733444bed254d59de282e4bf76ed0def5245dcc1f575a,local
+6 route,sh D6/reader/run.sh route,D6/reader/expected/route.out,8,e72c5a96b03763b25c9d81328212a859cc501861f8c58d129e3c9eb179afffa3,local
+6 figures,sh D6/reader/run.sh figures,D6/reader/expected/figures.out,8,064e0674cedfac98a3d724ed4464d9e823dacb01217aee98a6f045d8c1e028b8,local
+6 table2,sh D6/reader/run.sh table2,D6/reader/expected/table2.out,10,5c6e3852c814506f4acc7f459b9f5893a950267494ff022f3c07fa1cd95684ef,local
+6 inputs,sh D6/reader/run.sh inputs,D6/reader/expected/inputs.out,4,ae8ff4511f1d82c68a004a40d9ffde1c9ee62bb0a3fb695a36cdc6f717471280,external
+6 bind,sh D6/reader/run.sh bind,D6/reader/expected/bind.out,21,91beb035b4a4627ddbe95df9b256df5da985ed461a22483cd490decb1f9868f5,external
+6 replay,sh D6/reader/run.sh replay,D6/reader/expected/replay.out,31,c3b51e841a44b00545fc4ecbd5084a2303d272472eb6a7f62286b42540be82c2,external
+6 full,sh D6/reader/run.sh full,D6/reader/expected/full.out,45,ed195bfd4d64276e451b264f804037bd8a578453a05723f259607ff9a5e7d3a4,external
+3 12C2 c35,"sh D3/check.sh 12C2 c35 ""$w/12C2-c35""",D3/expected/12C2-c35.out,2,d94c3db8c8cb449b8e7d08e532ebee0519d4b1c9f64a2368250c14af7c1a4c7e,coverage
+3 12C2 generation,"sh D3/check.sh 12C2 generation ""$w/12C2-generation""",D3/expected/12C2-generation.out,5,f1db3d31af114fef435eb18507a21980ba27a1e59f7a36f0bd9531cf3e832278,coverage
+3 12C2 local,"sh D3/check.sh 12C2 local ""$w/12C2-local""",D3/expected/12C2-local.out,12,bb149c7e981e3ca3b9b1664444411e899209156949c55067f62d83a94da44c1f,coverage
+3 12C3 replay,"sh D3/check.sh 12C3 replay ""$w/12C3-replay""",D3/expected/12C3-replay.out,9,eaa677ca9f272d89ae677d69de59ba127497312ae5b27738a1c9c7d6a9a82239,coverage
+3 12C4 replay,"sh D3/check.sh 12C4 replay ""$w/12C4-replay""",D3/expected/12C4-replay.out,8,72e5636f24e1223ac8b465873290a524c90845e2a597ca18b2d35d03b2a41a38,coverage
+3 12C5 replay,"sh D3/check.sh 12C5 replay ""$w/12C5-replay""",D3/expected/12C5-replay.out,2,487008565c64b50a87cb4c84aabd2e994cfeb3e2dd27e10be94523a9f6d68e26,coverage
+3 12C6 replay,"sh D3/check.sh 12C6 replay ""$w/12C6-replay""",D3/expected/12C6-replay.out,2,c2234701c9df05282e96d86985d972703412971fad1e12e7651dd39b7744a433,coverage
+3 13C2 replay,"sh D3/check.sh 13C2 replay ""$w/13C2-replay""",D3/expected/13C2-replay.out,9,754378949ace1c4f1da0ec93bef0c9928aaadb68c6e2058bf1f86b42a6199732,coverage
+3 13C3 generation,"sh D3/check.sh 13C3 generation ""$w/13C3-generation""",D3/expected/13C3-generation.out,6,54603cbc8b6ccf1dc591ece571e818dced14155ff6817f48c5c34886413990fd,coverage
+3 13C3 local,"sh D3/check.sh 13C3 local ""$w/13C3-local""",D3/expected/13C3-local.out,16,3a4dbbef82a31726fef38fa6ed5038c9cf05f759d5273c8bd90e2a27f9cdcd1f,coverage
+3 13C4 replay,"sh D3/check.sh 13C4 replay ""$w/13C4-replay""",D3/expected/13C4-replay.out,9,686f87a0e60b0d24535f1014364d2588e4cb1cfd2b9083b338d714085e6afe08,coverage
+3 13C5 replay,"sh D3/check.sh 13C5 replay ""$w/13C5-replay""",D3/expected/13C5-replay.out,8,ce0f01e7d76dcddd68b0c0487e8c849b74ce1468eafaa1bb620712511c21b023,coverage
+3 13C6 replay,"sh D3/check.sh 13C6 replay ""$w/13C6-replay""",D3/expected/13C6-replay.out,2,ca95fff6ac3646d5c94224f7ad345321d3cfce5e24193c25f5b5a4aeff4da30a,coverage
+3 14C2 replay,"sh D3/check.sh 14C2 replay ""$w/14C2-replay""",D3/expected/14C2-replay.out,11,e2c96c364997f0d9db5188feaf215eccd2633f39853c25d0d1efa9ab64e4df60,coverage
+3 14C3 replay,"sh D3/check.sh 14C3 replay ""$w/14C3-replay""",D3/expected/14C3-replay.out,9,491c8c7990e0e5446a3fd3ed401276d076269befb94cbd85beef755a0f27f0dd,coverage
+3 14C4 replay,"sh D3/check.sh 14C4 replay ""$w/14C4-replay""",D3/expected/14C4-replay.out,9,9bb0c0cea06f993a3ebefb7f5a60ebdcd4e164b146d452cc1461ab7d2d4e3948,coverage
+3 14C5 c11,"sh D3/check.sh 14C5 c11 ""$w/14C5-c11""",D3/expected/14C5-c11.out,2,831ae0e64d44b55fe2f1e2183e48750bd4d9ccdd30789275d042ee7543de12e0,coverage
+3 14C5 c13,"sh D3/check.sh 14C5 c13 ""$w/14C5-c13""",D3/expected/14C5-c13.out,2,d350cb0e03ffea58576c47156023cd5a19ce0e5ec01f031031826bc89160ecd0,coverage
+3 14C5 c14,"sh D3/check.sh 14C5 c14 ""$w/14C5-c14""",D3/expected/14C5-c14.out,3,d92719850aae1138fbe7f4c95b7d7bd88dc620b96c5caf1403ae01e89f33c1d7,coverage
+3 14C5 generation,"sh D3/check.sh 14C5 generation ""$w/14C5-generation""",D3/expected/14C5-generation.out,2,d7c386387ea7379eba54dbf6145bdb1312437328c1f4b0b6057d23a044607170,coverage
+3 14C5 replay,"sh D3/check.sh 14C5 replay ""$w/14C5-replay""",D3/expected/14C5-replay.out,11,4890d753fa0c928fea1cc7fa8d84947ea69fd0093d0a186b383b81bbba432a05,coverage
+3 14C5 split,"sh D3/check.sh 14C5 split ""$w/14C5-split""",D3/expected/14C5-split.out,3,a73197ea5c3e998994db252c3774bde7f908e7a9b19e8bacde812b800a1f8840,coverage
+3 14C5 terminals,"sh D3/check.sh 14C5 terminals ""$w/14C5-terminals""",D3/expected/14C5-terminals.out,10,b1f62dcde9cd980e171db4e0109e6a7a148f028e497255cbbf377cb92b7f9fd6,coverage
+3 14C6 replay,"sh D3/check.sh 14C6 replay ""$w/14C6-replay""",D3/expected/14C6-replay.out,4,1cd5c3a4df3035e7a150988f4eba1dfeff55246557822e481e71fee2fca2f054,coverage
+3 14C7 replay,"sh D3/check.sh 14C7 replay ""$w/14C7-replay""",D3/expected/14C7-replay.out,2,fdf3b004ecdb9ef1489a84c27d69d8e2582ca65b0d49f2cdb66dc2eb2c21a742,coverage
+3 LE11 anchors,"sh D3/check.sh LE11 anchors ""$w/LE11-anchors""",D3/expected/LE11-anchors.out,2,8088501c3af2571fb8fa975110cbb428ceb810f26ee9c4cc351adadb781002bd,coverage
+3 LE11 full,"sh D3/check.sh LE11 full ""$w/LE11-full""",D3/expected/LE11-full.out,11,6aaa86e93bf1ac3c777336969fc54e5884d0effe4028201bf306ad955053ac90,coverage
+3 LE11 generation,"sh D3/check.sh LE11 generation ""$w/LE11-generation""",D3/expected/LE11-generation.out,3,ae030ff587f1c27513d0e00fed63f9e435edd96b020e353e02814d422b153b03,coverage
+3 LE11 routes,"sh D3/check.sh LE11 routes ""$w/LE11-routes""",D3/expected/LE11-routes.out,10,cd09b06fc4f6376698c8ecf20b591cb3db74b8fda9bbf7779ab15fd5def832fd,coverage
+3 LE11 terminals,"sh D3/check.sh LE11 terminals ""$w/LE11-terminals""",D3/expected/LE11-terminals.out,10,00f071e0338edd5ca9a560e71789db149e38149e9d8e097ffa58af3e9e303f9f,coverage
+3 all shadows,"sh D3/check.sh all shadows ""$w/all-shadows""",D3/expected/all-shadows.out,15,66ea76f5fd68891a71c25b1b6b9e21d1cbd00ddeb3f01b4a31a3e2bb6bf8f68f,coverage
+3 domains,python3 -B -S VERIFY.py domains,D3/expected/domains.out,21,d554186d0e49618a9e10eca03909d7a44cfe9622e6ba2304caeb51aa6ff2f884,ledger
+3 orbits,python3 -B -S Orbits.py,D3/expected/orbits.out,6,a34a11d6881056154c676d241eef6b67941940815e1499b5e8323c85094d6a6e,coverage
+6 census,"python3 -B -S VERIFY.py census ""$w/census""",D6/reader/expected/census.out,2,b3c433404b72827c889fb8e74c810785380f74ecd92b19377626c20ae5209725,census
