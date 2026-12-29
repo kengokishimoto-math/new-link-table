@@ -1,6 +1,6 @@
 # Reading and citing version 2.0.0
 
-Kengo Kishimoto, *A New Table of Prime Non-Split Links and Their Geometric Classification*, [arXiv:2612.16549v1](https://arxiv.org/abs/2612.16549v1). Cite the [project](https://github.com/kengokishimoto-math/new-link-table), edition, volume and section. For a calculation also give the evidence key, command, input digests and software versions.
+Kengo Kishimoto, *A New Table of Prime Non-Split Links and Their Geometric Classification*, [arXiv:2612.16549v2](https://arxiv.org/abs/2612.16549v2). Cite the [project](https://github.com/kengokishimoto-math/new-link-table), edition, volume and section. For a calculation also give the evidence key, command, input digests and software versions.
 
 The [reading index](Reading.csv) identifies the printed body page and the PDF page. In the release archive, resolve all program and input paths in [Locations](Locations.csv), [EvidenceFiles](EvidenceFiles.csv) and [Commands](Commands.csv) from the directory v2 containing VERIFY.py. Locations lists definitions. Commands records reference outputs. The evidence sheets distinguish the first check from the additional conditions.
 

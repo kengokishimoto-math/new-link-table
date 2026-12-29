@@ -2,9 +2,9 @@
 
 Kengo Kishimoto, Osaka Institute of Technology
 
-Data and verification materials for [*A New Table of Prime Non-Split Links and Their Geometric Classification*](https://arxiv.org/abs/2612.16549v1).
+Data and verification materials for [*A New Table of Prime Non-Split Links and Their Geometric Classification*](https://arxiv.org/abs/2612.16549v2).
 
-**Version 2.0.0** This edition covers Parts I–V. The published article and its ancillary files remain unchanged.
+**Version 2.0.0** This edition covers Parts I–V. Section 4 of the revised article describes the computations in greater detail. The only ancillary file for arXiv v2 is the revised *Supplementary Data Guide*. The two CSV tables are unchanged from [arXiv v1](https://arxiv.org/abs/2612.16549v1). You can find both tables and their license files in `v2/PartI/` after extracting the release archive. References to arXiv v1 in the archive reflect the version available when the data were released.
 
 The table lists 115,702 prime non-split link types with at least two components and at most fourteen crossings. We identify mirror images and disregard component order and orientation. The geometric classification gives 114,796 hyperbolic types, 20 Seifert fibered types and 886 JSJ types. The correspondence assigns 120,574 historical Hoste–Thistlethwaite names to representatives.
 
@@ -89,7 +89,7 @@ Consult [sources and reuse](docs/v2/Sources.md), [routine locations](docs/v2/Loc
 
 Please cite both the article and the edition you used.
 
-- Kengo Kishimoto. *A New Table of Prime Non-Split Links and Their Geometric Classification*. [arXiv:2612.16549v1](https://arxiv.org/abs/2612.16549v1) (2026).
+- Kengo Kishimoto. *A New Table of Prime Non-Split Links and Their Geometric Classification*. [arXiv:2612.16549v2](https://arxiv.org/abs/2612.16549v2) (2026).
 - Kengo Kishimoto. *A New Table of Prime Non-Split Links and Their Geometric Classification — Data and Verification Materials*. [New Link Table](https://github.com/kengokishimoto-math/new-link-table), version 2.0.0.
 
 For computations, include the evidence key, command, input digests and software versions. See [CITATION.cff](CITATION.cff) for the citation metadata.
